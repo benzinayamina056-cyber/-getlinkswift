@@ -8,6 +8,8 @@ export interface ShortLink {
   qrCodeUrl: string;
   status: 'active' | 'disabled';
   params: Record<string, string>;
+  password?: string; // Optional password protection
+  expiresAt?: string;
 }
 
 export interface AnalyticsData {
@@ -21,4 +23,5 @@ export interface CreateLinkRequest {
   url: string;
   customAlias?: string;
   params?: Record<string, string>;
+  password?: string;
 }
