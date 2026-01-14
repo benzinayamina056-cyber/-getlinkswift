@@ -1,0 +1,5 @@
+{
+  "name": "getlinkswift",
+  "description": "A production-ready URL shortener platform optimized for Cloudflare, featuring QR codes, advanced parameter tracking, and real-time edge analytics.",
+  "requestFramePermissions": []
+}
